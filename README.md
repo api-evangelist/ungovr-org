@@ -1,4 +1,4 @@
-# ungovr-org
+# UnGovr
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ungovr-org is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ungovr.org/
+UnGovr is a nonprofit organization that maps government entities worldwide and builds open tools that run on this data. It aims to accelerate transparency and trust in government by providing a public‑interest identity, geography, and routing layer. The platform offers an Atlas of entities, request and monitoring tools, and open data APIs for developers, journalists, researchers, and civic tech.
+
+**Areas:** Company · Nonprofit · CivicTech · OpenData · Transparency
+
+## UnGovr on APIs.io
+
+Everything profiled for UnGovr is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ungovr-org/](https://apis.io/providers/ungovr-org/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [UnGovr Ai Laws API](https://apis.io/apis/ungovr-org/ungovr-org-ai-laws-api/) — The Ai Laws API from UnGovr, for ai laws.
+- [UnGovr Cgj API](https://apis.io/apis/ungovr-org/ungovr-org-cgj-api/) — The Cgj API from UnGovr, for cgj.
+- [UnGovr Crosswalk API](https://apis.io/apis/ungovr-org/ungovr-org-crosswalk-api/) — The Crosswalk API from UnGovr, for crosswalk.
+- [UnGovr Entities API](https://apis.io/apis/ungovr-org/ungovr-org-entities-api/) — The Entities API from UnGovr, for entities.
+- [UnGovr Laws API](https://apis.io/apis/ungovr-org/ungovr-org-laws-api/) — The Laws API from UnGovr, for laws.
+- [UnGovr Meta API](https://apis.io/apis/ungovr-org/ungovr-org-meta-api/) — The Meta API from UnGovr, for meta.
+- [UnGovr Names API](https://apis.io/apis/ungovr-org/ungovr-org-names-api/) — The Names API from UnGovr, for names.
+- [UnGovr Products API](https://apis.io/apis/ungovr-org/ungovr-org-products-api/) — The Products API from UnGovr, for products.
+- [UnGovr Products.json API](https://apis.io/apis/ungovr-org/ungovr-org-products-json-api/) — The Products.json API from UnGovr, for products.json.
+- [UnGovr Request API](https://apis.io/apis/ungovr-org/ungovr-org-request-api/) — The Request API from UnGovr, for request.
+- [UnGovr Schema API](https://apis.io/apis/ungovr-org/ungovr-org-schema-api/) — The Schema API from UnGovr, for schema.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [UnGovr Agentic Access](https://apis.io/agentic-access/ungovr-org/ungovr-org-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [UnGovr API Rules](https://apis.io/rules/ungovr-org/ungovr-org-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [UnGovr Authentication](https://apis.io/security/ungovr-org/ungovr-org-authentication/)
+- [UnGovr Domain Security](https://apis.io/security/ungovr-org/ungovr-org-domain-security/)
+- [UnGovr Vulnerability Disclosure](https://apis.io/security/ungovr-org/ungovr-org-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ungovr.org/)
+- [API reference](https://www.ungovr.org/open-data/api)
+- [Support](https://ungovr.org/support/new?src=www)
+- [Terms of service](https://www.ungovr.org/terms)
+- [Privacy policy](https://www.ungovr.org/privacy)
+- [GitHub](https://github.com/ungovr)
+
+## API Evangelist rating
+
+**Kin Score 42.0** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 47.4 |
+| Contract governance | 65.5 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 27.7 |
+
+**Agent readiness 41.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ungovr-org/](https://apis.io/providers/ungovr-org/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UnGovr: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ungovr-org/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
